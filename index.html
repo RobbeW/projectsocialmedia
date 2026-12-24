@@ -13,11 +13,46 @@
   <meta name="color-scheme" content="only light" />
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href="/projectsocialmedia/brand/rw.png" />
-  <script type="module" crossorigin src="/projectsocialmedia/assets/landing-CJlLheJX.js"></script>
-  <link rel="modulepreload" crossorigin href="/projectsocialmedia/assets/modulepreload-polyfill-P2Xu9kJm.js">
-  <link rel="stylesheet" crossorigin href="/projectsocialmedia/assets/landing-CiL-vNA1.css">
+  <script type="module" crossorigin src="/projectsocialmedia/assets/landing-B9BsJyot.js"></script>
+  <link rel="modulepreload" crossorigin href="/projectsocialmedia/assets/launch-DwuQ-eON.js">
+  <link rel="stylesheet" crossorigin href="/projectsocialmedia/assets/launch-DJB1ia2I.css">
+  <link rel="stylesheet" crossorigin href="/projectsocialmedia/assets/landing-BJ90c7mg.css">
 </head>
 <body>
+  <!-- The launch mark of the app (index.html). Shown once per tab session, here or in the app. -->
+  <div id="sm-launch" class="sm-launch" aria-hidden="true" hidden>
+    <div class="sm-launch__content">
+      <svg class="sm-launch__mark" viewBox="0 0 120 84" focusable="false">
+        <circle class="sm-launch__data sm-launch__data--1" cx="9" cy="70" r="5" />
+        <circle class="sm-launch__data sm-launch__data--2" cx="23" cy="56" r="5" />
+        <circle class="sm-launch__profile" cx="46" cy="38" r="17" />
+        <rect class="sm-launch__card" x="74" y="16" width="36" height="46" rx="7" />
+        <circle class="sm-launch__accent" cx="109" cy="18" r="7" />
+      </svg>
+      <p class="sm-launch__title">Sociale media in de Klas</p>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var panel = document.getElementById('sm-launch');
+      var html = document.documentElement;
+      try {
+        if (document.visibilityState === 'hidden' || sessionStorage.getItem('sm-launch-seen')) return;
+        sessionStorage.setItem('sm-launch-seen', '1');
+      } catch (e) {
+        return;
+      }
+      panel.hidden = false;
+      html.setAttribute('data-launch', 'on');
+      html.setAttribute('data-launch-start', String(performance.now()));
+      // Safety net: never leave the panel up if the script fails to load.
+      setTimeout(function () {
+        if (!document.getElementById('sm-launch')) return;
+        panel.remove();
+        html.removeAttribute('data-launch');
+      }, 4000);
+    })();
+  </script>
   <a class="skip-link" href="#main">Spring naar hoofdinhoud</a>
 
   <header class="site-header">
@@ -70,7 +105,7 @@
               <div class="post is-last">
                 <img src="/projectsocialmedia/assets/pup-DGGsQlD_.webp" alt="" width="260" height="500" />
                 <span class="chosen">Gekozen voor jou</span><div class="rail"><svg class="heart" viewBox="0 0 24 24"><path d="M12 20.5 4.4 13a4.9 4.9 0 0 1 0-7 4.9 4.9 0 0 1 7 0l.6.6.6-.6a4.9 4.9 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z" /></svg><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-4.5 4V16H4Z" /></svg><svg viewBox="0 0 24 24"><path d="m13 5 7 6.5-7 6.5v-4c-4.5 0-7 1.2-9 4 .6-5 3.8-8.5 9-9Z" /></svg></div>
-                <p><strong>Fien</strong> Nat geworden</p>
+                <p><strong>Fien</strong> Het ruikt hier naar natte hond</p>
               </div>
               </div>
               <div class="phone-top"><span>22:47</span><i></i><span>Voor jou</span></div>
@@ -117,7 +152,7 @@
         <article class="card">
           <div class="step-number" aria-hidden="true">4</div>
           <h3>Viraal of onderdrukt?</h3>
-          <p>Zes, zeven! Hoe raakte dat overal? Leerlingen rekenen uit hoe “67” viraal gaat. En waarom schrijft iemand 🍉 als het over Gaza gaat? Ze berekenen wat er gebeurt als een app een bericht minder toont en onderzoeken of apps dat echt doen, zoals veel gebruikers vermoeden.</p>
+          <p>Zes, zeven! Leerlingen rekenen uit hoe “67” overal raakte. En waarom schrijft iemand 🍉 als het over Gaza gaat? Veel gebruikers vermoeden dat apps die berichten minder tonen.</p>
         </article>
       </div>
     </section>
