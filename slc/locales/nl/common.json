@@ -1,0 +1,318 @@
+{
+  "pilot": {
+    "noActivity": "Er zijn nog geen acties vastgelegd. Bekijk de feed en kom daarna hier terug.",
+    "noEngagement": "Er is nog te weinig activiteit om je interesses af te leiden. Geef bijvoorbeeld een bericht in de feed een vind-ik-leuk.",
+    "errorRecovery": "Deze pagina kon niet laden. Laad ze opnieuw.",
+    "reload": "Opnieuw laden"
+  },
+  "app": {
+    "language": "Taal wijzigen"
+  },
+  "extracted": {
+    "retry": "Opnieuw proberen",
+    "unknownAuthor": "Onbekende maker",
+    "uploadedImage": "Geüploade afbeelding",
+    "classroomUnavailable": {
+      "title": "Klasverbinding niet beschikbaar",
+      "description": "Live klassessies zijn op deze site nog niet ingeschakeld.",
+      "back": "Terug naar start"
+    },
+    "routeError": {
+      "notFound": "Pagina niet gevonden",
+      "title": "Er ging iets mis",
+      "description": "Meld dit probleem aan",
+      "projectLink": "ons project op GitHub",
+      "instructions": "als je tijd hebt. Voeg de informatie hieronder toe en vernieuw de pagina om opnieuw te proberen."
+    }
+  },
+  "extractedStart": {
+    "title": "Lokale oefensessie",
+    "profile": "Profiel",
+    "selectProfile": "Kies een fictief profiel",
+    "reset": "Resetten",
+    "end": "Einde",
+    "noticeTitle": "Fictieve leeromgeving",
+    "notice": "Deze oefensessie werkt lokaal. Als je de pagina herlaadt, begin je opnieuw. Je voortgang wordt niet opgeslagen.",
+    "loading": "Lesinhoud laden…",
+    "loadError": "De lesinhoud kon niet laden. Probeer opnieuw.",
+    "actionError": "De sessie kon niet starten. Probeer opnieuw.",
+    "button": "Oefenfeed openen",
+    "description": "Werk lokaal met een fictief profiel. Je voortgang wordt niet opgeslagen."
+  },
+  "labels": {
+    "contentItem": "Inhoudsitem",
+    "missingName": "Naam ontbreekt",
+    "unknownUser": "Onbekende gebruiker"
+  },
+  "common": {
+    "errors": {
+      "unknown": "Er ging iets mis. Probeer opnieuw.",
+      "content_not_found": "De afbeeldingsinhoud kan niet worden gedownload",
+      "peer_failed": "Verbinden lukt niet",
+      "peer_retrying": "Verbinding verbroken, opnieuw proberen...",
+      "peer_nortc": "Peer-to-peer starten lukt niet. Heb je internetverbinding?",
+      "peer_no_peer": "De andere deelnemer is niet gevonden",
+      "peer_nowebcam": "Je moet cameragebruik toestaan om het gesprek te maken",
+      "missing_dependency": "Dit bestand verwijst naar ontbrekende inhoud",
+      "missing_embeddings": "Bij afbeeldingen ontbreken embeddings",
+      "missing_points": "Afbeeldingen zijn niet in kaart gebracht",
+      "missing_cluster": "Afbeeldingen hebben geen cluster"
+    },
+    "titles": {
+      "error": "Probleem",
+      "saving": "Opslaan",
+      "paused": "Gepauzeerd"
+    },
+    "messages": {
+      "paused": "De app is gepauzeerd."
+    },
+    "actions": {
+      "close": "Sluiten"
+    }
+  },
+  "loader": {
+    "messages": {
+      "cameraPermission": "Om rechtstreeks met andere toestellen te verbinden, moet je tijdelijk cameragebruik toestaan.",
+      "connecting": "Verbinden...",
+      "disconnected": "Verbinding met het andere toestel verbroken",
+      "retry": "Opnieuw proberen...",
+      "content_load": "Inhoud laden",
+      "content_download": "Inhoud downloaden",
+      "ready": "Verbonden",
+      "content_none": "Inhoud klaar",
+      "starting": "Verbinden...",
+      "wifiNetwork": "Je gegevens worden via internet verstuurd omdat je niet op hetzelfde wifinetwerk zit.",
+      "permNetwork": "Je gegevens worden via internet verstuurd omdat je geen cameratoegang toestond.",
+      "quality0": "Controleren...",
+      "quality1": "Zwakke verbinding",
+      "quality2": "Verbonden",
+      "quality3": "Verbonden",
+      "failed": "Geen verbinding"
+    },
+    "errors": {
+      "unknown": "Er is een verbindingsprobleem opgetreden",
+      "id-in-use": "Iemand gebruikt deze code al",
+      "peer-not-found": "De code is niet gevonden",
+      "missing-ice": "Verbinden lukt niet; misschien ben je offline.",
+      "no-signaling": "Onze server antwoordt niet",
+      "bad-browser": "Je toestel ondersteunt deze app niet",
+      "unknownContent": "Er is een probleem met de media-inhoud",
+      "load": "De media-inhoud kan niet worden geladen",
+      "download": "De media-inhoud kan niet worden gedownload",
+      "none": "Oké"
+    },
+    "titles": {
+      "iceConfig": "Instellen",
+      "permission": "Toestemmingen",
+      "connecting": "Verbinding",
+      "error": "Probleem",
+      "contentLoad": "Media-inhoud",
+      "networkType": "Informatie"
+    },
+    "actions": {
+      "close": "Sluiten"
+    }
+  },
+  "workflow": {
+    "titles": {
+      "data": "Gegevens",
+      "cluster": "Gelijkaardige gebruikers",
+      "profile": "Interesseprofiel",
+      "map": "Aanbevelingskaart"
+    },
+    "actions": {
+      "selectUser": "Gebruiker kiezen",
+      "refresh": "Vernieuwen"
+    }
+  },
+  "feed": {
+    "actions": {
+      "follow": "Volgen",
+      "unfollow": "Niet meer volgen",
+      "enterUser": "Invoeren",
+      "moreComments": "Meer reacties",
+      "post": "Plaatsen"
+    },
+    "titles": {
+      "shareWith": "Delen met",
+      "home": "Afbeeldingenfeed",
+      "data": "Je gegevensspoor",
+      "share": "Delen met anderen",
+      "profile": "Je interesseprofiel",
+      "recommendations": "Je aanbevelingen",
+      "post": "Inhoud plaatsen"
+    },
+    "placeholders": {
+      "comment": "Schrijf hier een reactie..."
+    },
+    "messages": {
+      "noComments": "Nog geen reacties.",
+      "usernameError": {
+        "missing": "Een gebruikersnaam is verplicht",
+        "long": "De gebruikersnaam is te lang",
+        "short": "De gebruikersnaam moet minstens 3 tekens hebben"
+      },
+      "fullnameError": {
+        "missing": "Je volledige naam is verplicht"
+      },
+      "alreadyOpen": "Je hebt de app al open in een ander tabblad.",
+      "sharedBy": "Gedeeld door {{name}}."
+    },
+    "actionlog": {
+      "dwell": "{{time}} seconde(n) bekeken",
+      "inactive": "{{time}} seconde(n) inactief",
+      "seen": "Afbeelding bekeken",
+      "follow": "Maker gevolgd",
+      "like": "Afbeelding leuk gevonden",
+      "share_public": "Afbeelding gedeeld",
+      "comment": "Reactie van {{length}} tekens",
+      "engagement": "Activiteitsbijdrage",
+      "end": "Gebruik van de app gestopt",
+      "unreact": "Reactie ongedaan gemaakt",
+      "hide": "Afbeelding verborgen"
+    },
+    "labels": {
+      "enterUsername": "Gebruikersnaam invoeren",
+      "enterFullname": "Volledige naam invoeren",
+      "hidden": "Verborgen"
+    },
+    "aria": {
+      "showLikeOptions": "Vind-ik-leuk voor afbeelding",
+      "showComments": "Reacties tonen",
+      "showShareOptions": "Deelopties tonen",
+      "shareLink": "Link om de feed te openen",
+      "restoreUser": "Vorige sessie herstellen",
+      "hide": "Deze afbeelding verbergen"
+    }
+  },
+  "profile": {
+    "titles": {
+      "sharingPreference": "Deelvoorkeuren",
+      "viewPreference": "Kijkvoorkeuren",
+      "commentPreference": "Reactievoorkeuren",
+      "followPreference": "Volgvoorkeuren",
+      "reactPreference": "Reactievoorkeuren",
+      "yourData": "Je gegevensspoor",
+      "yourProfile": "Je interesseprofiel",
+      "yourRecommendations": "Je aanbevelingen",
+      "shareProfile": "Profiel delen",
+      "engagement": "Je activiteit",
+      "newPost": "Bericht maken"
+    },
+    "labels": {
+      "followers": "volgers",
+      "posts": "berichten",
+      "follows": "volgt",
+      "yourPosts": "Je berichten",
+      "missingPosts": "Berichten die je toevoegt, verschijnen hier."
+    },
+    "actions": {
+      "more": "Meer",
+      "post": "Plaatsen",
+      "print": "Afdrukken",
+      "download": "Afbeelding downloaden"
+    },
+    "messages": {
+      "connection": "Verbind nieuwe gebruikers met de QR-code of gebruik de bestaande netwerk-pincode <Code>{{codeText}}</Code>."
+    }
+  },
+  "recommendations": {
+    "actions": {
+      "back": "Terug",
+      "continue": "Doorgaan",
+      "close": "Sluiten",
+      "change": "Wijzigen",
+      "refresh": "Weergave vernieuwen",
+      "invert": "Omkeren"
+    },
+    "labels": {
+      "topicCandidate": "Gevonden via #{{topic}}.",
+      "popularCandidate": "Gevonden bij populaire afbeeldingen.",
+      "random": "Willekeurig gevonden uit alle afbeeldingen.",
+      "coengagedCandidate": "Gevonden via een andere afbeelding waarmee je iets deed.",
+      "similarUserCandidate": "Gebruiker \"{{userName}}\" lijkt op jou en deed iets met deze afbeelding.",
+      "candidateAll": "Alle opties (standaard)",
+      "candidateLabels": "Je favoriete hashtags gebruiken",
+      "candidateUsers": "Van gelijkaardige mensen",
+      "candidateCoengaged": "Van je recente activiteiten",
+      "candidateRandom": "Eender welke afbeelding",
+      "candidatePersonal": "Persoonlijk",
+      "candidatePopular": "Populair",
+      "candidateRecent": "Recent geplaatst",
+      "candidateNonPersonal": "Niet persoonlijk",
+      "candidatePersonalAndNon": "Beide (standaard)",
+      "scoringPredict": "Activiteit voorspellen",
+      "scoringGeneral": "Alleen inhoudsscore",
+      "scoringRandom": "Een willekeurige afbeelding",
+      "scoringAll": "Alle scores combineren (standaard)",
+      "score": "Score",
+      "diversity": "Variatie",
+      "selectionProbability": "Een beetje variatie toevoegen",
+      "selectionRank": "Geen variatie",
+      "imageGrid": "Beste aanbevelingen tonen",
+      "heatmap": "Alle afbeeldingen tonen"
+    },
+    "titles": {
+      "candidateDiscovery": "Hoe worden kandidaten gevonden?",
+      "scoringOptions": "Hoe rangschikken we afbeeldingen?",
+      "candidatesPersonal": "Welke persoonlijke kandidaten?",
+      "candidatesNonPersonal": "Hoe kies je niet-persoonlijke kandidaten?",
+      "diversityOptions": "Moet er variatie zijn?",
+      "candidateOrigin": "Waar gevonden",
+      "predictedScore": "Rangschikkingsscore",
+      "explainScore": "Waarom je misschien reageert"
+    },
+    "descriptions": {
+      "selectHint": "Kies een afbeelding om te zien waarom ze wordt voorgesteld.",
+      "heatHint": "Klik om in te zoomen. De kaart toont modelscores, omgerekend naar dezelfde schaal.",
+      "scoringPredict": "Voorspel of je actief zou zijn bij de afbeelding",
+      "scoringGeneral": "Kijk alleen naar populariteit",
+      "scoringRandom": "Kies een volgorde zonder score",
+      "scoringAll": "Gebruik een combinatie van alles",
+      "candidateAll": "Gebruik alle beschikbare kandidaten als vertrekpunt.",
+      "candidateUsers": "Afbeeldingen die mensen in dezelfde groep leuk vonden",
+      "candidateLabels": "Zoek afbeeldingen die bij je interesses passen",
+      "candidateCoengaged": "Wat anderen leuk vonden bij dezelfde afbeeldingen",
+      "candidateRandom": "Kies iets uit alle afbeeldingen",
+      "candidatePopular": "Van de populairste afbeeldingen",
+      "candidateRecent": "Iets recents dat nog weinig bekeken is",
+      "candidatePersonal": "Gebruik alleen je profiel om afbeeldingen te vinden",
+      "candidateNonPersonal": "Zoek afbeeldingen zonder je profiel te gebruiken",
+      "candidatePersonalAndNon": "Gebruik persoonlijke en niet-persoonlijke opties samen",
+      "selectionProbability": "Laat ook afbeeldingen met een lagere score toe",
+      "selectionRank": "Kies alleen afbeeldingen met de beste scores"
+    },
+    "features": {
+      "taste": "Gelijkenis van interesses",
+      "random": "Willekeurige bijdrage",
+      "coengagement": "Gedeelde activiteiten",
+      "sharing": "Bijdrage aan delen",
+      "commenting": "Bijdrage aan reacties",
+      "following": "Bijdrage aan volgen",
+      "reacting": "Bijdrage aan vind-ik-leuk",
+      "viewing": "Bijdrage aan bekijken",
+      "lastSeen": "Niet recent bekeken",
+      "popularity": "Populariteit",
+      "reaction": "Bijdrage aan vind-ik-leuk",
+      "lastEngaged": "Geen activiteit"
+    },
+    "aria": {
+      "imageSelect": "Aanbeveling nummer {{number}} kiezen",
+      "refresh": "Aanbevelingen vernieuwen",
+      "invert": "Heatmap omkeren",
+      "heatmap": "Kaart van genormaliseerde modelscores tonen",
+      "imageGrid": "Raster met beste aanbevelingen tonen"
+    }
+  },
+  "start": {
+    "subtitle": "Drie lessen over hoe een app kiest wat jij te zien krijgt.",
+    "actions": {
+      "createNew": "Nieuwe klassessie maken",
+      "go": "Starten"
+    },
+    "labels": {
+      "enterCode": "Bestaande netwerk-pincode",
+      "or": "of"
+    }
+  }
+}

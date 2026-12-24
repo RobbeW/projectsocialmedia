@@ -1,0 +1,1 @@
+var e=[],t=new Set;function n(){t.forEach(e=>e())}function r(t,r,i=Date.now()){e=[...e,{contentId:t,kind:r,timestamp:i}].slice(-500),n()}function i(){return e}function a(e){return t.add(e),()=>{t.delete(e)}}function o(){e.length&&(e=[],n())}export{a as i,r as n,o as r,i as t};

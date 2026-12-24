@@ -1,0 +1,15 @@
+{
+    "short_name": "Sociale media",
+    "name": "Sociale media in de Klas",
+    "icons": [
+        {
+            "src": "brand/slc.png",
+            "sizes": "250x250",
+            "type": "image/png"
+        }
+    ],
+    "start_url": ".",
+    "display": "standalone",
+    "theme_color": "#001E2D",
+    "background_color": "#F5F7F8"
+}

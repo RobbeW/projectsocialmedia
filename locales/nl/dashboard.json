@@ -1,0 +1,271 @@
+{
+  "library": {
+    "title": "Kies een versie",
+    "showMore": {
+      "title": "Meer opties"
+    },
+    "generic": {
+      "title": "Originele inhoud",
+      "description": "Oorspronkelijke broninhoud voor vergelijking met onze eigen leerset."
+    },
+    "guidedDefault": {
+      "title": "Voor de klas",
+      "description": "Leg belangrijke mechanismen van sociale media uit met een begeleide stap-voor-stapinterface."
+    },
+    "kiosk": {
+      "title": "Kioskdemo",
+      "description": "Een automatische demonstratie die blijft herhalen tot iemand iets doet."
+    },
+    "public": {
+      "title": "Publieke demonstratie",
+      "description": "Gebruik een veiliger, beperkt sociaal netwerk voor een groot publiek."
+    },
+    "example": {
+      "title": "Voorbeeldgegevens",
+      "description": "Toon geanonimiseerde voorbeeldgegevens van 19 kinderen in een klas."
+    },
+    "blank": {
+      "title": "Leeg",
+      "description": "Voeg eigen foto's toe of kies foto's van het web voor aangepaste inhoud."
+    },
+    "reetta": {
+      "title": "Voor andere gebruikers",
+      "description": "Een volledig sociaal netwerk met meer dan 700 vrije afbeeldingen in 7 categorieën: eten, hobby's, dieren, levensstijl, mode, sport en landschappen."
+    },
+    "jussi": {
+      "title": "Veilige inhoud",
+      "description": "Algemene inhoud met extra filtering van gevoelige inhoud."
+    },
+    "open": {
+      "title": "Open inhoud",
+      "description": "Laad eigen inhoud als een ZIP-bestand met het ondersteunde inhoudsformaat.",
+      "open": "Openen",
+      "cancel": "Annuleren",
+      "inputLabel": "Link naar .zip-bestand met inhoud",
+      "alert": "Het bestand moet op een server staan die CORS-aanvragen toestaat."
+    }
+  },
+  "menu": {
+    "vis": {
+      "title": "Visualisaties",
+      "socialgraph": "Sociaal netwerk",
+      "heatmap": "Heatmaps",
+      "usergrid": "Gebruikersraster",
+      "coengagement": "Relaties tussen inhoud",
+      "topics": "Relaties tussen onderwerpen",
+      "workflow": "Gegevensstroom"
+    },
+    "tables": {
+      "title": "Gegevenstabellen",
+      "actionlog": "Activiteitenlogboek",
+      "userstats": "Gebruikerstabel",
+      "contentengage": "Activiteiten bij inhoud",
+      "topicengage": "Activiteiten bij onderwerpen"
+    },
+    "guides": {
+      "title": "Begeleide interfaces",
+      "default": "Basisbegrippen",
+      "kiosk": "Kiosk",
+      "none": "Geen",
+      "custom": "Open handleiding"
+    },
+    "tools": {
+      "title": "Tools",
+      "addcontent": "Inhoud toevoegen",
+      "browseContent": "Inhoud bekijken",
+      "simulator": "Gebruikerssimulator"
+    },
+    "settings": {
+      "title": "Instellingen",
+      "app": "App-interface",
+      "recommendation": "Aanbevelingen"
+    }
+  },
+  "settings": {
+    "titles": {
+      "app": "Instellingen van de app-interface",
+      "feed": "Feedactiviteiten",
+      "appmenu": "Menu-items",
+      "recom": "Aanbevelingen",
+      "visualisation": "Visualisaties"
+    },
+    "app": {
+      "hideFeedMenu": "Onderste menu verbergen",
+      "hideDataView": "Gegevensweergave uitschakelen",
+      "hideProfileView": "Profielweergave uitschakelen",
+      "hideRecommendationsView": "Aanbevelingen uitschakelen",
+      "hidePostContent": "Inhoud plaatsen uitschakelen",
+      "hideOwnProfile": "Eigen profielpagina uitschakelen",
+      "showFeedImageLabels": "Hashtags bij afbeeldingen tonen",
+      "hideSharing": "Delen uitschakelen",
+      "disableComments": "Reageren uitschakelen",
+      "disableLiking": "Vind-ik-leuk uitschakelen",
+      "disableFollowing": "Volgen uitschakelen",
+      "disableSharing": "Delen uitschakelen",
+      "showRecommendationWizard": "Wizard tonen",
+      "showCandidateWizard": "Persoonlijk of niet-persoonlijk",
+      "showCandidateRefinementWizard": "Meer kandidaatopties tonen",
+      "showScoringWizard": "Scoreopties tonen",
+      "showDiversityWizard": "Variatieopties tonen",
+      "hideRecommendationMenu": "Menu verbergen",
+      "hideExplainedScores": "Score-uitleg verbergen",
+      "hideCandidateOrigin": "Herkomst van afbeelding verbergen"
+    },
+    "vis": {
+      "socialMenu": "Menu sociaal netwerk tonen",
+      "gridMenu": "Menu gebruikersraster tonen"
+    }
+  },
+  "dashboard": {
+    "titles": {
+      "settings": "Instellingen",
+      "general": "Algemeen",
+      "feedApp": "Feed-app",
+      "flowApp": "Stroom-app",
+      "recommendations": "Aanbevelingen",
+      "socialGraph": "Sociale grafiek",
+      "people": "Mensen",
+      "deleteUser": "Gebruiker verwijderen",
+      "connectUsers": "Gebruikers verbinden",
+      "userSelect": "Gebruiker kiezen",
+      "usersSelect": "Gebruikers kiezen",
+      "simulator": "Gebruikerssimulator",
+      "replay": "Afspelen"
+    },
+    "labels": {
+      "usePopularCandidates": "Populaire kandidaten gebruiken",
+      "popularityScore": "Populariteit gebruiken",
+      "heatmapGlobal": "Populariteit van afbeeldingen",
+      "heatmapEngagement": "Eerdere activiteit bij afbeeldingen",
+      "heatmapRecommendation": "Kans op aanbeveling van afbeelding",
+      "theme": "Thema",
+      "themeDefault": "Standaard",
+      "themeHighContrast": "Hoog contrast",
+      "showSocialGraphSettings": "Grafiekinstellingen",
+      "saveGraphImage": "Grafiek als afbeelding downloaden",
+      "heatmapUsers": "Gebruikers kiezen",
+      "refresh": "Vernieuwen",
+      "invertHeatmap": "Heatmap omkeren",
+      "shareTip": "Deelcode tonen",
+      "openTip": "Bewaarde gegevens uploaden",
+      "saveTip": "Gegevens downloaden",
+      "engagedImages": "Afbeeldingen met activiteit tonen",
+      "topicCloud": "Onderwerpenwolk tonen",
+      "showLines": "Verbindingslijnen tonen",
+      "showLabels": "Gebruikersnamen tonen",
+      "edgeScaling": "Grootte van grafiek wijzigen",
+      "similarPercent": "Gelijkenisdrempel voor links",
+      "nodeCharge": "Sterkte van de scheidingskracht",
+      "hideFeedMenu": "Menu in feedweergave verbergen",
+      "refreshGraph": "Grafiekweergave vernieuwen",
+      "clusterColouring": "Gebruikers per groep kleuren",
+      "egoSelect": "Niet-verbonden gebruikers verbergen bij selectie",
+      "useTopicCandidates": "Kandidaten uit interesselabels gebruiken",
+      "useRandomCandidates": "Willekeurige kandidaten gebruiken",
+      "useCoengagedCandidates": "Kandidaten uit gedeelde activiteiten gebruiken",
+      "useSimilarUserCandidates": "Kandidaten van gelijkaardige gebruikers gebruiken",
+      "candidates": "Mechanismen voor kandidaatkeuze",
+      "scoring": "Scorekenmerken",
+      "selectionMechanism": "Strategie voor uiteindelijke selectie",
+      "tasteScore": "Score voor gelijkenis van interesses gebruiken",
+      "sharingScore": "Kans op delen gebruiken",
+      "coengagementScore": "Gelijkenis van gedeelde activiteiten gebruiken",
+      "followingScore": "Kans op volgen gebruiken",
+      "commentingScore": "Kans op reageren gebruiken",
+      "lastSeenScore": "Tijd sinds laatste weergave gebruiken",
+      "reactionScore": "Kans op reageren gebruiken",
+      "viewingScore": "Kans op bekijken gebruiken",
+      "rankSelection": "Hoogst gerangschikte kandidaten gebruiken",
+      "distributionSelection": "Score als selectiekans gebruiken",
+      "disableFeedApp": "Alle gebruikers pauzeren",
+      "hideDataView": "Gegevensweergave verbergen",
+      "hideProfileView": "Profielweergave verbergen",
+      "hideRecommendationsView": "Aanbevelingen verbergen",
+      "showData": "Loggegevens van gebruiker tonen",
+      "showProfile": "Gebruikersprofiel tonen",
+      "showRecommendations": "Aanbevelingen van gebruiker tonen",
+      "deleteUser": "Gebruiker verwijderen",
+      "showFeed": "Feed van gebruiker tonen",
+      "collectResearch": "Onderzoeksgegevens verzamelen",
+      "showFeedImageLabels": "Afbeeldingslabels in feed tonen",
+      "allLinks": "Alle links opnemen",
+      "showReplay": "Afspeelknoppen tonen",
+      "stop": "Stoppen",
+      "play": "Afspelen",
+      "appOptions": "Opties voor feed-app",
+      "none": "geen",
+      "showSettings": "Geavanceerde instellingen",
+      "showTools": "Geavanceerd toolmenu tonen",
+      "toolsMenu": "Geavanceerde tools",
+      "toolAnonymise": "Alle gegevens anonimiseren",
+      "showMainMenu": "Hoofdmenu van app tonen",
+      "alwaysActive": "Huidige afbeelding actief houden",
+      "profileImage": "Profielfoto's",
+      "similarityThreshold": "Drempel voor verschil in gelijkenis",
+      "limitLinks": "Maximum aantal links per knooppunt",
+      "agentCount": "Aantal gebruikers",
+      "playbackSpeed": "Snelheid",
+      "autoCamera": "Automatische camera",
+      "autoEdges": "Links automatisch aanpassen",
+      "appType": "Type gebruikersapplicatie",
+      "feedApp": "Instagramstijl",
+      "flowApp": "Gegevensstroomstijl",
+      "blackboxFlow": "Gegevensstroom verbergen",
+      "hideFeedInWorkflow": "Feed in gegevensstroom verbergen",
+      "heatmapFactor": "Contrast van kaart",
+      "heatmapDimension": "Rastergrootte"
+    },
+    "messages": {
+      "connection": "Verbind nieuwe gebruikers met je sociale netwerk via de QR-code of gebruik de pincode <Code>{{codeText}}</Code> via de link hieronder.",
+      "tip": "Klik op de QR-code om verbinding te maken.",
+      "waitingPeople": "Wachten op deelnemers...",
+      "onePerson": "{{count}} deelnemer heeft zich aangemeld.",
+      "manyPeople": "{{count}} deelnemers hebben zich aangemeld.",
+      "loading": "Je sociale netwerk maken...",
+      "confirmDeleteUser": "Zeker dat je gebruiker \"{{name}}\" wilt verwijderen?"
+    },
+    "actions": {
+      "start": "Starten",
+      "cancel": "Annuleren",
+      "close": "Sluiten",
+      "delete": "Verwijderen",
+      "demo": "Demo",
+      "select": "Kiezen",
+      "simulate": "Simuleren",
+      "zoomIn": "Inzoomen",
+      "zoomOut": "Uitzoomen"
+    },
+    "aria": {
+      "linkForFeed": "Link voor een nieuwe gebruikersfeed",
+      "socialMenu": "Menu van sociale grafiek",
+      "socialUserMenu": "Menu voor een gebruiker",
+      "mainMenu": "Hoofdzijmenu openen of sluiten"
+    },
+    "report": {
+      "tip": "Een probleem of idee melden",
+      "button": "Feedback",
+      "cancel": "Annuleren",
+      "title": "Feedback of bug",
+      "reason": "Reden",
+      "bug": "Er is een probleem",
+      "feedback": "Ik heb een idee",
+      "other": "Andere reden",
+      "message": "Bericht",
+      "send": "Versturen",
+      "error": "Rapport versturen mislukt."
+    }
+  },
+  "tables": {
+    "titles": {
+      "actionlog": "Activiteitenlogboek",
+      "userstats": "Gebruikerstabel",
+      "contentengage": "Activiteiten bij inhoud",
+      "topictable": "Activiteiten bij onderwerpen"
+    },
+    "tooltips": {
+      "columns": "Kolommen",
+      "filter": "Filter",
+      "export": "CSV exporteren"
+    }
+  }
+}

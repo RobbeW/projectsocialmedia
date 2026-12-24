@@ -1,0 +1,20 @@
+{
+    "short_name": "AI in de Klas",
+    "name": "AI in de Klas — sociale media",
+    "icons": [
+        {
+            "src": "brand/ai-in-de-klas.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        },
+        {
+            "src": "brand/ai-in-de-klas.svg",
+            "type": "image/svg+xml",
+            "sizes": "any"
+        }
+    ],
+    "start_url": ".",
+    "display": "standalone",
+    "theme_color": "#5200FF",
+    "background_color": "#F8F7F3"
+}

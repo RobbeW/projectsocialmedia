@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html data-brand="slc"
+    lang="nl-BE"
+    translate="no"
+>
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            property="og:url"
+            content="https://robbew.github.io/projectsocialmedia/"
+        />
+        <meta
+            property="og:type"
+            content="website"
+        />
+        <meta
+            property="og:title"
+            content="Sociale media in de Klas"
+        />
+        <meta
+            property="og:description"
+            content="Een leeromgeving over gegevens, interesses en aanbevelingen in je feed."
+        />
+        <meta
+            property="og:image"
+            content="https://robbew.github.io/projectsocialmedia/brand/slc.png"
+        />
+        <link
+            rel="icon"
+            href="/projectsocialmedia/slc/brand/slc.png"
+        />
+        <!-- Runtime classroom endpoints; rewritten by the server container, empty on static hosting. -->
+        <script src="/projectsocialmedia/slc/app-config.js"></script>
+        <meta name="color-scheme" content="only light" />
+        <meta
+            name="theme-color"
+            content="#ffffff"
+        />
+        <meta
+            name="description"
+            content="Sociale media in de Klas: scroll door een feed en bekijk wat de app over je bijhoudt."
+        />
+        <link
+            rel="apple-touch-icon"
+            href="/projectsocialmedia/slc/brand/slc.png"
+        />
+        <link
+            rel="manifest"
+            href="/projectsocialmedia/slc/manifest.json"
+        />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <title>Sociale media in de Klas</title>
+      <script type="module" crossorigin src="/projectsocialmedia/slc/assets/index-D_l3DtYp.js"></script>
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/jsx-runtime-Cx0BB4qO.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/modulepreload-polyfill-P2Xu9kJm.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/appUrl-DBl-Snks.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/useReducedMotion-C4iNjrmM.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/Fade-DbhUoY9y.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/useTranslation-BTjRChNI.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/hooks-C4Cy20UJ.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/lib-DxzzI0hq.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/react-DBFOkF7j.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/RtlProvider-C2Nqfiep.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/main-xgANKJby.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/services-CCnN1slT.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/brand-BZ6P2Hfv.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/style.module-emmoUUFT.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/demoMode-s6M2Y674.js">
+      <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/services-BEUl_89L.css">
+      <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/style-7AhmvDs9.css">
+      <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/index-BqIqUy-a.css">
+    </head>
+    <body>
+        <!-- Launch mark: data dots, profile ring, recommended card, accent. Shown once per tab session. -->
+        <div
+            id="sm-launch"
+            class="sm-launch"
+            aria-hidden="true"
+            hidden
+        >
+            <div class="sm-launch__content">
+                <svg
+                    class="sm-launch__mark"
+                    viewBox="0 0 120 84"
+                    focusable="false"
+                >
+                    <circle class="sm-launch__data sm-launch__data--1" cx="9" cy="70" r="5" />
+                    <circle class="sm-launch__data sm-launch__data--2" cx="23" cy="56" r="5" />
+                    <circle class="sm-launch__profile" cx="46" cy="38" r="17" />
+                    <rect class="sm-launch__card" x="74" y="16" width="36" height="46" rx="7" />
+                    <circle class="sm-launch__accent" cx="109" cy="18" r="7" />
+                </svg>
+                <p class="sm-launch__title">Sociale media in de Klas</p>
+            </div>
+        </div>
+        <script>
+            (function () {
+                var panel = document.getElementById('sm-launch');
+                var html = document.documentElement;
+                try {
+                    if (document.visibilityState === 'hidden' || sessionStorage.getItem('sm-launch-seen')) return;
+                    sessionStorage.setItem('sm-launch-seen', '1');
+                } catch (e) {
+                    return;
+                }
+                panel.hidden = false;
+                html.setAttribute('data-launch', 'on');
+                html.setAttribute('data-launch-start', String(performance.now()));
+                // Safety net: never leave the panel up if the app script fails to load.
+                setTimeout(function () {
+                    if (!document.getElementById('sm-launch')) return;
+                    panel.remove();
+                    html.removeAttribute('data-launch');
+                    var root = document.getElementById('root');
+                    if (root) root.removeAttribute('inert');
+                }, 4000);
+            })();
+        </script>
+        <div id="root"></div>
+    </body>
+</html>
