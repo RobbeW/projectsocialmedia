@@ -11,22 +11,30 @@
   <meta name="color-scheme" content="only light" />
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href="/projectsocialmedia/slc/brand/slc.png" />
-  <script type="module" crossorigin src="/projectsocialmedia/slc/assets/landing-BECwEYg3.js"></script>
-  <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/launch-DwuQ-eON.js">
-  <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/launch-DJB1ia2I.css">
-  <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/landing-CDquMdw7.css">
+  <script type="module" crossorigin src="/projectsocialmedia/slc/assets/landing-8znXKwlK.js"></script>
+  <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/launch-BgCIF1I0.js">
+  <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/launch-eE8csHue.css">
+  <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/landing-gydRNMGB.css">
 </head>
 <body>
-  <!-- The launch mark of the app (index.html). Shown once per tab session, here or in the app. -->
+  <!-- The launch mark of the app (index.html); here its phone grows into the phone of the hero. Shown once per tab session, here or in the app. -->
   <div id="sm-launch" class="sm-launch" aria-hidden="true" hidden>
     <div class="sm-launch__content">
-      <svg class="sm-launch__mark" viewBox="0 0 120 84" focusable="false">
-        <circle class="sm-launch__data sm-launch__data--1" cx="9" cy="70" r="5" />
-        <circle class="sm-launch__data sm-launch__data--2" cx="23" cy="56" r="5" />
-        <circle class="sm-launch__profile" cx="46" cy="38" r="17" />
-        <rect class="sm-launch__card" x="74" y="16" width="36" height="46" rx="7" />
-        <circle class="sm-launch__accent" cx="109" cy="18" r="7" />
-      </svg>
+      <div class="sm-launch__phone">
+        <svg viewBox="0 0 250 466" focusable="false">
+          <clipPath id="sm-launch-screen"><rect x="8" y="8" width="234" height="450" rx="32" /></clipPath>
+          <rect class="sm-launch__body" width="250" height="466" rx="40" />
+          <g clip-path="url(#sm-launch-screen)">
+            <g class="sm-launch__post">
+              <rect x="8" y="8" width="234" height="450" />
+              <image href="/projectsocialmedia/slc/assets/hond-qrfLrycq.webp" x="8" y="8" width="234" height="450" preserveAspectRatio="xMidYMid slice" />
+            </g>
+          </g>
+          <rect x="96" y="18" width="58" height="17" rx="8.5" />
+          <rect class="sm-launch__outline" x="4" y="4" width="242" height="458" rx="36" />
+          <path class="sm-launch__heart" d="M125 412 71.8 359.5a34.3 34.3 0 0 1 0-49 34.3 34.3 0 0 1 49 0l4.2 4.2 4.2-4.2a34.3 34.3 0 0 1 49 0 34.3 34.3 0 0 1 0 49Z" />
+        </svg>
+      </div>
       <p class="sm-launch__title">Sociale media in de Klas</p>
     </div>
   </div>
@@ -88,7 +96,7 @@
 
       <figure class="hero-demo" id="heroDemo" data-step="0">
         <div class="stage" role="img" aria-label="Voorbeeld op een smartphone. Je kijkt 4,2 seconden naar een post met een hond en liket die. Je scrolt na 0,8 seconden voorbij een post over basketbal. De app leidt daaruit af dat je van dieren houdt en toont daarna weer een hond.">
-          <div class="phone" aria-hidden="true">
+          <div class="phone" data-launch-target aria-hidden="true">
             <div class="screen">
               <div class="reel">
               <div class="post is-first">

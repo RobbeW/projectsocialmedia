@@ -52,10 +52,10 @@
             name="viewport"
             content="width=device-width, initial-scale=1.0"
         />
-        <title>Sociale media in de Klas</title>
-      <script type="module" crossorigin src="/projectsocialmedia/slc/assets/index-DLWR3vx0.js"></script>
+        <title>Sociale media in de Klas</title>
+      <script type="module" crossorigin src="/projectsocialmedia/slc/assets/index-B4BOPDR8.js"></script>
       <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/jsx-runtime-Cx0BB4qO.js">
-      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/launch-DwuQ-eON.js">
+      <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/launch-BgCIF1I0.js">
       <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/appUrl-DBl-Snks.js">
       <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/useReducedMotion-C4iNjrmM.js">
       <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/Fade-DbhUoY9y.js">
@@ -69,13 +69,13 @@
       <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/brand-BZ6P2Hfv.js">
       <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/style.module-emmoUUFT.js">
       <link rel="modulepreload" crossorigin href="/projectsocialmedia/slc/assets/demoMode-s6M2Y674.js">
-      <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/launch-DJB1ia2I.css">
+      <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/launch-eE8csHue.css">
       <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/services-BEUl_89L.css">
       <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/style-7AhmvDs9.css">
-      <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/index-Cu8nXGxN.css">
+      <link rel="stylesheet" crossorigin href="/projectsocialmedia/slc/assets/index-CZi9jt46.css">
     </head>
     <body>
-        <!-- Launch mark: data dots, profile ring, recommended card, accent. Shown once per tab session. -->
+        <!-- Launch mark: a phone, a post that slides in and a heart; the same as on landing.html. Shown once per tab session. -->
         <div
             id="sm-launch"
             class="sm-launch"
@@ -83,17 +83,21 @@
             hidden
         >
             <div class="sm-launch__content">
-                <svg
-                    class="sm-launch__mark"
-                    viewBox="0 0 120 84"
-                    focusable="false"
-                >
-                    <circle class="sm-launch__data sm-launch__data--1" cx="9" cy="70" r="5" />
-                    <circle class="sm-launch__data sm-launch__data--2" cx="23" cy="56" r="5" />
-                    <circle class="sm-launch__profile" cx="46" cy="38" r="17" />
-                    <rect class="sm-launch__card" x="74" y="16" width="36" height="46" rx="7" />
-                    <circle class="sm-launch__accent" cx="109" cy="18" r="7" />
-                </svg>
+                <div class="sm-launch__phone">
+                    <svg viewBox="0 0 250 466" focusable="false">
+                        <clipPath id="sm-launch-screen"><rect x="8" y="8" width="234" height="450" rx="32" /></clipPath>
+                        <rect class="sm-launch__body" width="250" height="466" rx="40" />
+                        <g clip-path="url(#sm-launch-screen)">
+                            <g class="sm-launch__post">
+                                <rect x="8" y="8" width="234" height="450" />
+                                <image href="/projectsocialmedia/slc/assets/hond-qrfLrycq.webp" x="8" y="8" width="234" height="450" preserveAspectRatio="xMidYMid slice" />
+                            </g>
+                        </g>
+                        <rect x="96" y="18" width="58" height="17" rx="8.5" />
+                        <rect class="sm-launch__outline" x="4" y="4" width="242" height="458" rx="36" />
+                        <path class="sm-launch__heart" d="M125 412 71.8 359.5a34.3 34.3 0 0 1 0-49 34.3 34.3 0 0 1 49 0l4.2 4.2 4.2-4.2a34.3 34.3 0 0 1 49 0 34.3 34.3 0 0 1 0 49Z" />
+                    </svg>
+                </div>
                 <p class="sm-launch__title">Sociale media in de Klas</p>
             </div>
         </div>
@@ -120,6 +124,6 @@
                 }, 4000);
             })();
         </script>
-        <div id="root"></div>
+        <div id="root"></div>
     </body>
 </html>
