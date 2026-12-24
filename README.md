@@ -12,7 +12,7 @@ Vier lessen over sociale media en algoritmes, elk voor een lesuur van 45 minuten
 1. **Ontdek jouw For You-pagina.** Leerlingen scrollen door een feed en bekijken wat de app over hen bijhield.
 2. **Achter de schermen: wie lijkt op jou?** Ze meten afstanden op een grafiek en berekenen een aanbeveling.
 3. **Scrollen met je dichtste buren.** De likes van hun dichtste buren sturen de feed mee.
-4. **Viraal of onderdrukt?** Ze rekenen uit hoe een post viraal gaat en wat er gebeurt als een app een onderwerp minder toont.
+4. **Viraal of onderdrukt?** Ze rekenen uit hoe “67” viraal gaat en wat er gebeurt als een app berichten over Gaza minder toont. Veel gebruikers vermoeden dat dat echt gebeurt en schrijven daarom 🍉. Klopt dat?
 
 Deze repository bevat de demo. Je opent elke les als leerling of als leerkracht, zonder account of installatie. De 24 klasgenoten zijn verzonnen en je klikken blijven in je browser.
 
