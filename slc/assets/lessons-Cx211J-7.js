@@ -1,0 +1,1 @@
+var e={1:`Ontdek jouw For You-pagina`,2:`Achter de schermen: wie lijkt op jou?`,3:`Scrollen met je dichtste buren`,4:`Viraal of onderdrukt?`};function t(t){return`Les ${t} · ${e[t]}`}export{t};
